@@ -1,0 +1,20 @@
+{
+  "name": "مداد الهمزة",
+  "short_name": "مداد الهمزة",
+  "description": "تطبيق تعليمي تفاعلي لمهارات الكتابة: الفرق بين الهمزة والألف وهمزتا الوصل والقطع",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#FBF7F0",
+  "theme_color": "#792E3B",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
