@@ -609,10 +609,10 @@
     );
 
     const avatarPositions = [
-  { top: "53%", left: "79%" },
-  { top: "56%", left: "57%" },
-  { top: "54%", left: "36%" },
-  { top: "61%", left: "16%" }
+  { top: "66%", left: "79%" },
+  { top: "69%", left: "57%" },
+  { top: "67%", left: "36%" },
+  { top: "75%", left: "16%" }
 ];
 
 const avatarPosition =
