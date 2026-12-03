@@ -138,7 +138,6 @@ const MATERI = {
       order: 1,
       title: "الفرق بين الهمزة والألف",
       subtitle: "الهمزة في أول الكلمة",
-      sourcePage: 15,
       sections: [
         {
           id: "u1s1",
@@ -247,7 +246,6 @@ const MATERI = {
       order: 2,
       title: "همزة الوصل",
       subtitle: "تعريفها وفائدتها ومواضعها",
-      sourcePage: 16,
       sections: [
         {
           id: "u2s1",
@@ -360,7 +358,6 @@ const MATERI = {
       order: 3,
       title: "همزة القطع",
       subtitle: "تعريفها ومواضعها",
-      sourcePage: 16,
       sections: [
         {
           id: "u3s1",
@@ -386,7 +383,6 @@ const MATERI = {
         {
           id: "u3s2",
           title: "مواضع همزة القطع",
-          sourcePage: 17,
           paragraphs: ["تكون همزة القطع في:"],
           rules: [
             {
@@ -458,7 +454,6 @@ const MATERI = {
       order: 4,
       title: "رسم الهمزة والمقارنة بين الهمزتين",
       subtitle: "مراجعة وتطبيق",
-      sourcePage: 19,
       sections: [
         {
           id: "u4s1",
@@ -494,7 +489,6 @@ const MATERI = {
         {
           id: "u4s2",
           title: "موضع رسم همزة القطع",
-          sourcePage: 19,
           paragraphs: [],
           rules: [
             {
@@ -887,14 +881,13 @@ const MATERI = {
   ],
 
   /* ===================================================================
-     7) تطبيقات الكتاب (hlm. 18 – 21)
+     7) تطبيقات الكتاب
      =================================================================== */
   bookExercises: {
 
     /* ---- التطبيق 1: jawaban terbuka ---- */
     ex1: {
       id: "ex1",
-      sourcePage: 18,
       title: "التطبيق الأول",
       prompt: "وضح الفرق بين الهمزة والألف؟",
       modelAnswer: {
@@ -916,7 +909,6 @@ const MATERI = {
     /* ---- التطبيق 2: ayat dan jenis hamzah ---- */
     ex2: {
       id: "ex2",
-      sourcePage: 19,
       title: "التطبيق الثاني",
       prompt: "بين نوع الهمزة في الكلمات الآتية، قال الله تعالى:",
       items: [
@@ -989,7 +981,6 @@ const MATERI = {
     /* ---- التطبيق 3: pilih kata yang benar ---- */
     ex3: {
       id: "ex3",
-      sourcePage: 19,
       title: "التطبيق الثالث",
       prompt: "اختر الكلمة الصحيحة مما بين القوسين في الآتي:",
       items: [
@@ -1023,7 +1014,6 @@ const MATERI = {
     /* ---- التطبيق 4: fi'il amr dari mashdar ---- */
     ex4: {
       id: "ex4",
-      sourcePage: 20,
       title: "التطبيق الرابع",
       prompt: "هات أفعال الأمر من المصادر الآتية، ثم بين أنواع همزاتها، مع التعليل:",
       rows: [
@@ -1061,7 +1051,6 @@ const MATERI = {
     /* ---- التطبيق 5: koreksi teks ---- */
     ex5: {
       id: "ex5",
-      sourcePage: 20,
       title: "التطبيق الخامس",
       prompt: "اقرأ النص الآتي، ثم صحح كتابة همزتي الوصل والقطع للكلمات الواردة فيه:",
       /* Teks persis seperti di kitab (dengan kesalahan hamzah di dalamnya) */
