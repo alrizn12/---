@@ -123,6 +123,8 @@ img { max-width: 100%; height: auto; }
 .welcome-logo {
   width: min(100%, 275px);
   border-radius: 28px;
+  background: transparent;
+  mix-blend-mode: multiply;
   filter: drop-shadow(0 14px 24px rgba(84, 32, 42, 0.16));
   animation: floatBob 5s ease-in-out infinite;
 }
@@ -1115,11 +1117,10 @@ tr:last-child td { border-bottom: 0; }
 }
 
 .welcome-logo {
-    display: block;
-    width: min(100%, 275px);
-    height: auto;
-    object-fit: contain;
-    background: transparent;
-    mix-blend-mode: normal;
-    filter: drop-shadow(0 14px 24px rgba(84, 32, 42, 0.16));
+  width: min(100%, 275px);
+  border-radius: 28px;
+  background: transparent;
+  mix-blend-mode: multiply;
+  filter: drop-shadow(0 14px 24px rgba(84, 32, 42, 0.16));
+  animation: floatBob 5s ease-in-out infinite;
 }
