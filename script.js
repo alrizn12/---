@@ -608,11 +608,11 @@
       ((save.completedUnits.length + save.completedExercises.length) / (units.length + 5)) * 100
     );
 
-    const avatarPositions = [
-  { top: "59%", left: "79%" },
-  { top: "62%", left: "57%" },
-  { top: "60%", left: "36%" },
-  { top: "68%", left: "16%" }
+   const avatarPositions = [
+  { top: "42%", left: "79%" },
+  { top: "43%", left: "57%" },
+  { top: "42%", left: "36%" },
+  { top: "48%", left: "16%" }
 ];
 
 const avatarPosition =
