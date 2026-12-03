@@ -832,7 +832,7 @@
         <div class="page-head">
           <div>
             <h1>${esc(u.title)}</h1>
-            <p>${esc(u.subtitle || "")} ${u.sourcePage ? `· صفحة ${esc(u.sourcePage)}` : ""}</p>
+            <p>${esc(u.subtitle || "")}</p>
           </div>
           <div class="actions" style="margin-top:0">
             <button type="button" class="btn btn-gold btn-sm" data-complete-unit="${esc(u.id)}">
