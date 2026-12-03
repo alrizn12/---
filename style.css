@@ -1115,7 +1115,11 @@ tr:last-child td { border-bottom: 0; }
 }
 
 .welcome-logo {
-    background: transparent !important;
-    mix-blend-mode: multiply;
+    display: block;
+    width: min(100%, 275px);
+    height: auto;
     object-fit: contain;
+    background: transparent;
+    mix-blend-mode: normal;
+    filter: drop-shadow(0 14px 24px rgba(84, 32, 42, 0.16));
 }
