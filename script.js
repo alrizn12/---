@@ -608,6 +608,16 @@
       ((save.completedUnits.length + save.completedExercises.length) / (units.length + 5)) * 100
     );
 
+    const avatarPositions = [
+  { top: "53%", left: "79%" },
+  { top: "56%", left: "57%" },
+  { top: "54%", left: "36%" },
+  { top: "61%", left: "16%" }
+];
+
+const avatarPosition =
+  avatarPositions[Math.min(save.completedUnits.length, 3)];
+
     const missionCardHTML = `
       <div class="mission-floating-card">
         <div class="mission-floating-head">
@@ -634,7 +644,11 @@
       <section class="island-world-stage" aria-label="جزيرة مداد الهمزة التعليمية">
         <div class="island-scene-layer">
           ${islandSceneSVG()}
-          <div class="island-avatar-walker" aria-hidden="true">${renderAvatarSVG(save.profile, 72)}</div>
+          <div class="island-avatar-walker"
+     style="top:${avatarPosition.top}; left:${avatarPosition.left};"
+     aria-hidden="true">
+  ${renderAvatarSVG(save.profile, 72)}
+</div>
         </div>
 
         <div class="island-landmarks">
