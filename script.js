@@ -932,7 +932,7 @@
       const ex = be.ex1;
       inner = `
         <article class="parchment-card">
-          <h2>${esc(ex.title)} · صفحة ${esc(ex.sourcePage)}</h2>
+          <h2>${esc(ex.title)}</h2>
           <p style="color:var(--ink);font-weight:700">${esc(ex.prompt)}</p>
           <div class="form-field">
             <label for="ex1-notes">اكتب ملخصك للمقارنة بين الهمزة والألف:</label>
@@ -953,7 +953,7 @@
       const ex = be.ex2;
       inner = `
         <div class="parchment-card" style="margin-bottom:14px">
-          <h2>${esc(ex.title)} · صفحة ${esc(ex.sourcePage)}</h2>
+         <h2>${esc(ex.title)}</h2>
           <p style="color:var(--ink);font-weight:700">${esc(ex.prompt)}</p>
         </div>
         ${ex.items
@@ -992,7 +992,7 @@
       const ex = be.ex3;
       inner = `
         <article class="parchment-card">
-          <h2>${esc(ex.title)} · صفحة ${esc(ex.sourcePage)}</h2>
+          <h2>${esc(ex.title)}</h2>
           <p style="color:var(--ink);font-weight:700">${esc(ex.prompt)}</p>
           ${ex.items
             .map((it) => {
@@ -1021,7 +1021,7 @@
       const ex = be.ex4;
       inner = `
         <article class="parchment-card">
-          <h2>${esc(ex.title)} · صفحة ${esc(ex.sourcePage)}</h2>
+          <h2>${esc(ex.title)}</h2>
           <p style="color:var(--ink);font-weight:700">${esc(ex.prompt)}</p>
           <div class="table-wrap">
             <table>
@@ -1070,7 +1070,7 @@
 
       inner = `
         <article class="parchment-card">
-          <h2>${esc(ex.title)} · صفحة ${esc(ex.sourcePage)}</h2>
+          <h2>${esc(ex.title)}</h2>
           <p style="color:var(--ink);font-weight:700">${esc(ex.prompt)}</p>
           <div class="essay-box">${annotated}</div>
           <div class="card-grid">
