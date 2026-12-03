@@ -492,13 +492,12 @@ img { max-width: 100%; height: auto; }
 /* الشخصية التفاعلية على الجزيرة */
 .island-avatar-walker {
   position: absolute;
-  top: 66%;
-  left: 48%;
   transform: translate(-50%, -50%);
   pointer-events: none;
   z-index: 3;
   filter: drop-shadow(0 8px 10px rgba(84, 32, 42, 0.25));
   animation: floatBob 4s ease-in-out infinite;
+  transition: top 0.8s ease, left 0.8s ease;
 }
 
 /* شريط المسارات السريعة أسفل الجزيرة */
