@@ -1113,3 +1113,9 @@ tr:last-child td { border-bottom: 0; }
   .word-grid,
   .badge-grid { grid-template-columns: 1fr; }
 }
+
+.welcome-logo {
+    background: transparent !important;
+    mix-blend-mode: multiply;
+    object-fit: contain;
+}
