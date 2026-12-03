@@ -571,7 +571,7 @@
         <main class="welcome-stage">
           <section class="welcome-world-card">
             <div class="welcome-visual">
-              <img class="welcome-logo" src="logo_transparan.png" alt="شعار مداد الهمزة">
+              <img class="welcome-logo" src="https://alrizn12.github.io/---/logo_transparan.png?v=2" alt="شعار مداد الهمزة" style="display:block;width:275px;height:auto;object-fit:contain;background:white;">
               <div class="welcome-avatar-preview">
                 ${renderAvatarSVG(save.profile, 40)}
                 <span>مرحباً يا ${esc(save.profile.name)}</span>
