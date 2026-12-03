@@ -6,7 +6,7 @@ const ASSETS = [
   "./materi.js",
   "./script.js",
   "./manifest.webmanifest",
-  "./assets/logo.png"
+  "./logo_transparan.png"
 ];
 
 self.addEventListener("install", (event) => {
