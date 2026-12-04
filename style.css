@@ -1094,11 +1094,11 @@ tr:last-child td { border-bottom: 0; }
     width: 100%;
   }
   .island-mobile-panels {
-    display: grid;
-    gap: 10px;
-    padding: 0 12px 12px;
-    background: rgba(251, 247, 240, 0.72);
-  }
+  display: grid;
+  gap: 10px;
+  padding: 0 12px 110px;
+  background: rgba(251, 247, 240, 0.72);
+}
 
   .card-grid,
   .profile-grid,
