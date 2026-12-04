@@ -278,7 +278,7 @@
 
   /* ====== مشهد الجزيرة ثلاثية الأبعاد المندمج مع البيئة ====== */
   function islandSceneSVG() {
-    return `<svg class="island-svg-canvas" viewBox="0 0 1200 580" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    return `<svg class="island-svg-canvas" viewBox="0 0 1200 580" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
       <defs>
         <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0%" stop-color="#F6E5E6"/>
